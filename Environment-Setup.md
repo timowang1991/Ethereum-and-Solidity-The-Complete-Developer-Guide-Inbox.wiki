@@ -23,3 +23,7 @@ docker exec -it inbox sh
 npm run test
 node deploy.js
 ```
+
+# Step 3
+* Play around with 
+https://rinkeby.etherscan.io/address/{contract_address}
